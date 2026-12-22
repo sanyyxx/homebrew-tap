@@ -1,6 +1,6 @@
 cask "shotty" do
-  version "1.1.3"
-  sha256 "82e0c75247bd912f26c85f06a10086e438a3b6dbc5ed038c6df1c4698e35b0fd"
+  version "1.1.4"
+  sha256 "dc609619bf16a22cb4a3d3d18695f9e77e8b9f49e3c642bee2f925c4b31d5d21"
 
   url "https://github.com/sanyyxx/Shotty/releases/download/v#{version}/Shotty-#{version}.dmg"
   name "Shotty"
